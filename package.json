@@ -1,0 +1,25 @@
+{
+  "name": "ecommerce-core-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Типізоване ядро інтернет-магазину електроніки (Практична робота №2, TypeScript)",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "typescript",
+    "ecommerce",
+    "discriminated-unions",
+    "type-guards"
+  ],
+  "author": "Бартко Богдан Романович",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
